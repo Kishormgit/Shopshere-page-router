@@ -2,17 +2,23 @@
 
 @import "../components/categories/categories.css";
 @import "../components/hero/Hero.css";
-@import "../components/categories/categories.css";
 @import "../components/offers/OfferBanner.css";
 @import "../components/productdetail/ProductDetail.css";
- @import "../components/featured/FeaturedProducts.css";
- @import "../components/featured/ProductCard.css";
-@import "C:\WorkSpace\NextJs\Ecommerce App\shopsphere-page\src\pages\product\product.css";
-@import "C:\WorkSpace\NextJs\Ecommerce App\shopsphere-page\src\pages\cart.css";
+@import "../components/featured/FeaturedProducts.css";
+@import "../components/featured/ProductCard.css";
+
+/* Page Styles */
+@import "../pages/product/product.css";
+@import "../pages/cart.css";
+
 html,
 body {
   margin: 0;
   padding: 0;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 h1 {
