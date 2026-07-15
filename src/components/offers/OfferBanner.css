@@ -1,0 +1,435 @@
+.offer {
+  position: relative;
+  overflow: hidden;
+
+  max-width: 1300px;
+  margin: 100px auto;
+  padding: 90px 30px;
+
+  border-radius: 30px;
+
+  text-align: center;
+
+  color: white;
+}
+
+.gradient-bg {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(135deg, #6c63ff, #4b4cff, #00c6ff, #6c63ff);
+
+  background-size: 400% 400%;
+
+  animation: gradientMove 12s ease infinite;
+
+  z-index: -3;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  filter: blur(90px);
+
+  opacity: 0.45;
+
+  animation: floatGlow 8s ease-in-out infinite;
+}
+
+.glow1 {
+  width: 250px;
+  height: 250px;
+
+  background: #ffffff;
+
+  top: -60px;
+  left: -70px;
+}
+
+.glow2 {
+  width: 200px;
+  height: 200px;
+
+  background: #ffd93d;
+
+  bottom: -50px;
+  right: -40px;
+
+  animation-delay: 2s;
+}
+
+.glow3 {
+  width: 180px;
+  height: 180px;
+
+  background: #00f5ff;
+
+  top: 40%;
+  left: 55%;
+
+  animation-delay: 4s;
+}
+
+@keyframes floatGlow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-35px);
+  }
+}
+
+.offer-content {
+  position: relative;
+
+  z-index: 5;
+}
+
+.offer-tag {
+  display: inline-block;
+
+  padding: 10px 22px;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 30px;
+
+  font-weight: 600;
+
+  margin-bottom: 25px;
+}
+
+.offer h1 {
+  font-size: 60px;
+
+  margin-bottom: 15px;
+}
+
+.offer h2 {
+  font-size: 50px;
+
+  margin-bottom: 20px;
+}
+
+.offer h2 span {
+  color: #ffd93d;
+}
+
+.offer p {
+  max-width: 700px;
+
+  margin: auto;
+
+  font-size: 20px;
+
+  line-height: 1.8;
+
+  margin-bottom: 35px;
+}
+
+.offer-btn {
+  padding: 16px 45px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  background: white;
+
+  color: #6c63ff;
+
+  cursor: pointer;
+
+  transition: 0.4s;
+}
+
+.offer-btn:hover {
+  transform: translateY(-5px) scale(1.05);
+
+  box-shadow: 0 12px 30px rgba(255, 255, 255, 0.35);
+}
+
+.balloon {
+  position: absolute;
+  font-size: 50px;
+  animation: balloonFloat 6s ease-in-out infinite;
+  z-index: 2;
+}
+
+.balloon1 {
+  top: 10%;
+  left: 8%;
+}
+
+.balloon2 {
+  top: 70%;
+  right: 10%;
+  animation-delay: 2s;
+}
+
+.balloon3 {
+  top: 25%;
+  right: 20%;
+  animation-delay: 4s;
+}
+
+@keyframes balloonFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-30px) rotate(10deg);
+  }
+}
+
+.bag {
+  position: absolute;
+  font-size: 40px;
+  animation: bagFloat 5s ease-in-out infinite;
+  z-index: 2;
+}
+
+.bag1 {
+  bottom: 15%;
+  left: 18%;
+}
+
+.bag2 {
+  top: 15%;
+  right: 12%;
+  animation-delay: 2s;
+}
+
+.bag3 {
+  bottom: 20%;
+  right: 25%;
+  animation-delay: 4s;
+}
+
+@keyframes bagFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-18px) rotate(-8deg);
+  }
+}
+
+.particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.particles span {
+  position: absolute;
+
+  width: 6px;
+  height: 6px;
+
+  background: white;
+
+  border-radius: 50%;
+
+  opacity: 0.7;
+
+  animation: particle 8s linear infinite;
+}
+
+.particles span:nth-child(1) {
+  left: 5%;
+  animation-delay: 0s;
+}
+.particles span:nth-child(2) {
+  left: 12%;
+  animation-delay: 1s;
+}
+.particles span:nth-child(3) {
+  left: 18%;
+  animation-delay: 2s;
+}
+.particles span:nth-child(4) {
+  left: 24%;
+  animation-delay: 3s;
+}
+.particles span:nth-child(5) {
+  left: 30%;
+  animation-delay: 4s;
+}
+.particles span:nth-child(6) {
+  left: 36%;
+  animation-delay: 5s;
+}
+.particles span:nth-child(7) {
+  left: 42%;
+  animation-delay: 2s;
+}
+.particles span:nth-child(8) {
+  left: 48%;
+  animation-delay: 4s;
+}
+.particles span:nth-child(9) {
+  left: 54%;
+  animation-delay: 1s;
+}
+.particles span:nth-child(10) {
+  left: 60%;
+  animation-delay: 6s;
+}
+.particles span:nth-child(11) {
+  left: 66%;
+  animation-delay: 3s;
+}
+.particles span:nth-child(12) {
+  left: 72%;
+  animation-delay: 2s;
+}
+.particles span:nth-child(13) {
+  left: 78%;
+  animation-delay: 5s;
+}
+.particles span:nth-child(14) {
+  left: 84%;
+  animation-delay: 4s;
+}
+.particles span:nth-child(15) {
+  left: 90%;
+  animation-delay: 1s;
+}
+.particles span:nth-child(16) {
+  left: 15%;
+  animation-delay: 6s;
+}
+.particles span:nth-child(17) {
+  left: 35%;
+  animation-delay: 3s;
+}
+.particles span:nth-child(18) {
+  left: 50%;
+  animation-delay: 2s;
+}
+.particles span:nth-child(19) {
+  left: 65%;
+  animation-delay: 5s;
+}
+.particles span:nth-child(20) {
+  left: 80%;
+  animation-delay: 1s;
+}
+.particles span:nth-child(21) {
+  left: 95%;
+  animation-delay: 4s;
+}
+.particles span:nth-child(22) {
+  left: 25%;
+  animation-delay: 3s;
+}
+.particles span:nth-child(23) {
+  left: 55%;
+  animation-delay: 2s;
+}
+.particles span:nth-child(24) {
+  left: 75%;
+  animation-delay: 6s;
+}
+.particles span:nth-child(25) {
+  left: 45%;
+  animation-delay: 5s;
+}
+
+@keyframes particle {
+  0% {
+    transform: translateY(100px) scale(0);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(-500px) scale(1.5);
+    opacity: 0;
+  }
+}
+
+.timer {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 25px;
+
+  margin-top: 50px;
+
+  flex-wrap: wrap;
+}
+
+.time-box {
+  width: 110px;
+
+  padding: 20px;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  backdrop-filter: blur(15px);
+
+  border-radius: 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  transition: 0.3s;
+}
+
+.time-box:hover {
+  transform: translateY(-8px);
+
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.time-box h3 {
+  font-size: 40px;
+
+  margin-bottom: 8px;
+
+  color: #ffd93d;
+}
+
+.time-box span {
+  font-size: 15px;
+
+  font-weight: 600;
+
+  letter-spacing: 1px;
+
+  text-transform: uppercase;
+}
